@@ -1,0 +1,25 @@
+<h1>Admin Dashboard</h1>
+
+<input id="name" placeholder="Product Name">
+<input id="price" placeholder="Price">
+<input id="image" placeholder="Image URL">
+<input id="category" placeholder="Category">
+
+<button onclick="add()">Add Product</button>
+
+<script>
+function add() {
+  fetch("http://localhost:3000/admin/add-product", {
+    method: "POST",
+    headers: {"Content-Type":"application/json"},
+    body: JSON.stringify({
+      name: name.value,
+      price: price.value,
+      image: image.value,
+      category: category.value
+    })
+  });
+
+  alert("Product Added!");
+}
+</script>

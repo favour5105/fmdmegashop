@@ -1,0 +1,19 @@
+{
+  "products": [
+    { "id": 1, "name": "Men Suit", "price": 25000, "image": "men.jpg", "category": "men" },
+    { "id": 2, "name": "Women Dress", "price": 18000, "image": "women.jpg", "category": "women" },
+    { "id": 3, "name": "Gold Jewelry", "price": 50000, "image": "jewelry.jpg", "category": "jewelry" },
+    { "id": 4, "name": "Luxury Watch", "price": 70000, "image": "watch.jpg", "category": "watch" },
+    { "id": 5, "name": "Caps", "price": 5000, "image": "cap.jpg", "category": "cap" },
+    { "id": 6, "name": "Singlet", "price": 3000, "image": "singlet.jpg", "category": "singlet" },
+
+    { "id": 7, "name": "Men Shoes", "price": 20000, "image": "men-shoes.jpg", "category": "shoes" },
+    { "id": 8, "name": "Women Shoes", "price": 22000, "image": "women-shoes.jpg", "category": "shoes" },
+
+    { "id": 9, "name": "Children Dress", "price": 12000, "image": "children.jpg", "category": "kids" },
+    { "id": 10, "name": "Hoodie", "price": 15000, "image": "hoodie.jpg", "category": "hoodie" }
+
+    // 👉 YOU CAN CONTINUE UP TO 25+ ITEMS LIKE:
+    // bags, jeans, perfumes, belts, wristbands, underwear, etc
+  ]
+}
